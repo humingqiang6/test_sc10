@@ -1,1 +1,10 @@
-Nothing to ignore - the added file `fortran_loop.f90` is a source code file and should not be ignored.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test files
+.test_*
+```
