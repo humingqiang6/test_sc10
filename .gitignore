@@ -4,8 +4,11 @@
 *.obj
 *.out
 
-# Executables
-max_finder
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
@@ -21,20 +24,8 @@ max_finder
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Distribution and build directories
 dist/
 build/
+target/
 ```
