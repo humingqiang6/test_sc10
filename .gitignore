@@ -1,1 +1,1 @@
-Nothing should be ignored since the added file is a source code file (.swift) and there are no build artifacts, dependencies, or temporary files in the changes.
+Nothing needs to be added to .gitignore for this change list, as it only contains a single OCaml source file (.ml) being added, which is source code that should be tracked in version control.
