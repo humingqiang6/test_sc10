@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `get-user-info.ps1` is a PowerShell script file, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+Nothing should be ignored based on the provided file changes. The added files (`listLength.hs` and `randomxC41D3.hs`) are Haskell source code files, which should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
