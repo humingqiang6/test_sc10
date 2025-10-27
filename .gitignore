@@ -1,9 +1,32 @@
 ```
-# R-specific ignores
-*.rds
-*.RData
-*.rdata
-.Rhistory
-.Rprofile
-.Rproj.user/
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+.coverage.*
 ```
