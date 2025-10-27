@@ -1,9 +1,16 @@
 ```
-# R-specific ignores
-*.rds
-*.RData
-*.rdata
-.Rhistory
-.Rprofile
-.Rproj.user/
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.out
+
+# Dependencies
+*.f90~
+*.f90.o
+*.f90.mod
+
+# Executables
+numbers
 ```
