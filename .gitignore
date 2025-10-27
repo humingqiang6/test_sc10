@@ -1,19 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Dependencies
-go.sum
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
+# Executables
+mult_table_LpwWQRwy
+multiplication_table
+
+# Nim build artifacts
+*.nim.cache
+nimcache/
 ```
