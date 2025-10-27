@@ -1,0 +1,34 @@
+# Application Configuration
+title = "My Application Settings"
+
+[app]
+name = "Sample App"
+version = "1.0.0"
+debug = true
+environment = "development"
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp_db"
+username = "db_user"
+password = "db_password"
+timeout = 30
+
+[server]
+host = "0.0.0.0"
+port = 8080
+ssl_enabled = false
+max_connections = 100
+
+[logging]
+level = "info"
+file = "app.log"
+max_size = "10MB"
+max_backups = 5
+
+[features]
+enable_cache = true
+cache_ttl = 3600
+rate_limiting = true
+max_requests_per_minute = 100
