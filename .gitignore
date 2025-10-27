@@ -1,3 +1,9 @@
-(ansible_copy_task.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes - only a single YAML file was added)
+```
+# Temp files
+*.tmp
+*.temp
+*.toml.tmp
 
-(empty - output nothing)
+# Original temp file from changes
+tmp.bvsCs0eotx.toml
+```
