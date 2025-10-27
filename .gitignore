@@ -1,3 +1,26 @@
-(date_time_25bf3eb040c7fd7c.ps1 is a PowerShell script file, which is a source code file and should not be ignored)
-
-(empty — output nothing)
+```
+# Vue.js/JavaScript build artifacts
+dist/
+build/
+.nuxt/
+.next/
+.un~$
+*.vuepress/dist
+# Dependencies
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# OS generated files
+.DS_Store
+Thumbs.db
+```
