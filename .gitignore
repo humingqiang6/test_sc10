@@ -1,9 +1,24 @@
 ```
-# R-specific ignores
-*.rds
-*.RData
-*.rdata
-.Rhistory
-.Rprofile
-.Rproj.user/
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+
+# Dependencies
+.julia/
+.zig-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
