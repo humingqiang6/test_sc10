@@ -1,1 +1,5 @@
-Nothing to output - the added and modified files (compiler_info_macro.ex and README.md) are source/config files that should not be ignored.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+```
