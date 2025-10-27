@@ -1,22 +1,10 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.out
-
-# Dependencies
-lib/
-local/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.log
 
 # Editors
 .vscode/
@@ -24,7 +12,8 @@ local/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
