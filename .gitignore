@@ -1,42 +1,46 @@
 ```
-# PHP specific
-*.php~
+# Dependencies
+node_modules/
 
-# Temporary files
-*.tmp
-*.temp
+# Package lock file
+package-lock.json
+
+# Build artifacts
+dist/
+build/
+target/
 
 # Logs
 *.log
 
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Dependencies (if any common PHP frameworks detected)
-vendor/
-composer.lock
-
-# Build artifacts (if any)
-dist/
-build/
-*.phar
-
-# Cache directories
-.cache/
-__pycache__/
-*.cache
-
-# OS specific
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
 
 # Compressed files
 *.zip
@@ -57,8 +61,20 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+
+# MyPy cache
+.mypy_cache/
+# Pytest cache
+.pytest_cache/
+
+# Gradle
+.gradle/
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
