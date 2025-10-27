@@ -1,35 +1,28 @@
 ```
-# Docker-related
-*.dockerignore
-.Dockerfile*
-
-# Temporary and build files
-*.tmp
-*.temp
-build/
-dist/
-out/
-target/
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.dll
+*.so
+*.exe
+*.class
+*.out
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.coverage
-coverage/
-htmlcov/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Editors
 .vscode/
@@ -40,4 +33,17 @@ htmlcov/
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
