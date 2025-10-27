@@ -1,35 +1,27 @@
 ```
-# Docker-related
-*.dockerignore
-.Dockerfile*
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
 
-# Temporary and build files
-*.tmp
-*.temp
-build/
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
 dist/
-out/
-target/
+dist-newstyle/
+.stack-work/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.coverage
-coverage/
-htmlcov/
 
 # Editors
 .vscode/
@@ -37,7 +29,7 @@ htmlcov/
 *.swp
 *.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
