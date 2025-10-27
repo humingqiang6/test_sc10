@@ -1,6 +1,49 @@
-Nothing needs to be ignored in this case. The added files are:
-- `61qfijuaci.py` - Python source file
-- `image_processor.py` - Python source file  
-- `test_image.jpg` - Image file
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-These are all source code and asset files that should be tracked in version control, not ignored. There are no build artifacts, dependencies, temporary files, or other items that need to be added to .gitignore.
+# Dependencies
+.venv/
+venv/
+pip-log.txt
+pipenv/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.eggs
+*.whl
+```
