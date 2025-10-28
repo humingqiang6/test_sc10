@@ -1,9 +1,1 @@
-```
-# R-specific ignores
-*.rds
-*.RData
-*.rdata
-.Rhistory
-.Rprofile
-.Rproj.user/
-```
+Nothing to output - the added file 'string_extension_42.swift' is a source code file and should not be ignored.
