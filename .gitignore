@@ -1,4 +1,8 @@
 ```
-# Duplicate/multiple version files
-*_*.php
+# Configuration files
+*.yml
+*.yaml
+
+# Docker
+docker-compose.yml
 ```
