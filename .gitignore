@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Python source file being added.
+```
+# Swap files
+*.txt
+swap_*
+```
