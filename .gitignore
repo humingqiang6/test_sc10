@@ -1,4 +1,9 @@
 ```
-# Configuration files
-*.hcl
+# Assembly files - temp
+*.asm
+*.tmp
+
+# Log and temp files
+*.log
+*.tmp
 ```
