@@ -1,1 +1,25 @@
-Nothing needs to be added to .gitignore for this change list. The added file `rotate-animation.css` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+*.hcr
+dist/
+build/
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist-newstyle/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+# System files
+.DS_Store
+Thumbs.db
+```
