@@ -1,1 +1,23 @@
-Nothing should be ignored since the added file is a source code file (.swift) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
+_build/
+# Dependencies
+deps/
+_rebar/
+# Logs and temp files
+*.log
+erl_crash.dump
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+```
