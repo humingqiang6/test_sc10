@@ -1,68 +1,35 @@
 ```
-# Compiled and build artifacts
-*.pp
+# Dart/Flutter
+.dart_tool/
+.dart_server/
+build/
+*.g.dart
+*.freezed.dart
+*.g.part
 
 # Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
+pubspec.lock
+
+# Environment
 .env
 .env.local
 .env.*
 
-# Build directories
-build/
-dist/
-target/
-.out
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
 
-# Editors
+# Editor
 .vscode/
 .idea/
 *.swp
-*~
+*.swo
 
-# OS generated files
+# OS
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
