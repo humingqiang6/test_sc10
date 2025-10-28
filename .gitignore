@@ -1,3 +1,15 @@
-(focus-input-directive.vue is a source file, no build artifacts, dependencies, or temp files in the changes)
-
-(empty — output nothing)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
