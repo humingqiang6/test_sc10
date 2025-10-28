@@ -1,3 +1,33 @@
-```cpp
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
+# Dependencies
+go.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+dist/
+build/
+target/
 ```
