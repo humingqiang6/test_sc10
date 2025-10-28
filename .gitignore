@@ -1,4 +1,17 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.ex
+*.exs
+compile_info_*.ex
+compile_time_info_macro.ex
+use_compile_time_info.exs
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
