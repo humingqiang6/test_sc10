@@ -1,1 +1,14 @@
-Nothing should be ignored based on the provided file changes. The added file `get-user-info.ps1` is a PowerShell script file, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```json
+{
+  "name": "b51170f54125161b",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+```
