@@ -1,3 +1,32 @@
-(date_time_25bf3eb040c7fd7c.ps1 is a PowerShell script file, which is a source code file and should not be ignored)
+```
+# Compiled files
+*.bas
 
-(empty — output nothing)
+# Backup and swap files
+*~
+*.bak
+*.swp
+*.swo
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
