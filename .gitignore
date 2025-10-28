@@ -1,13 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-
-# Dependencies
-.julia/
-.zig-cache/
+# Environment
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -16,7 +11,34 @@
 
 # Editors
 .vscode/
-.idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # System files
 .DS_Store
