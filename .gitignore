@@ -1,9 +1,4 @@
 ```
-# Executables
-mult_table_LpwWQRwy
-multiplication_table
-
-# Nim build artifacts
-*.nim.cache
-nimcache/
+# System files
+*.ps1
 ```
