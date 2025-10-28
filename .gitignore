@@ -1,37 +1,4 @@
-```fsharp
-// Compiled and build artifacts
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.generated
-*.cache
-*.build
-*.tmp
-
-// Dependencies
-.paket/
-packages/
-bin/
-obj/
-
-// Logs and temp files
-*.log
-*.tmp
-
-// Environment
-.env
-.env.local
-*.env.*
-
-// Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-// OS
-.DS_Store
-Thumbs.db
+```
+# Compiled and build artifacts
+*.r
 ```
