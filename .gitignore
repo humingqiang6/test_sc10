@@ -1,3 +1,5 @@
-(focus-input-directive.vue is a source file, no build artifacts, dependencies, or temp files in the changes)
-
-(empty — output nothing)
+```
+# Zig build artifacts and dependencies
+zig-*/
+```
+zig.tar.xz
