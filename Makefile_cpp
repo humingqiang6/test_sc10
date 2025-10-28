@@ -1,0 +1,47 @@
+# Makefile for C++ project with build, test, and clean targets
+
+# Compiler settings
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+TARGET = main
+SOURCES = $(wildcard *.cpp)
+OBJECTS = $(SOURCES:.cpp=.o)
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Link executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+
+# Compile source files
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target (placeholder - customize based on your testing framework)
+test:
+	@echo "Running tests..."
+	# Add your test commands here, for example:
+	# ./test_runner
+	# Or if using a testing framework like Google Test:
+	# ./unit_tests --gtest_color=yes
+	@echo "Tests completed."
+
+# Clean target
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+	@echo "Build artifacts cleaned."
+
+# Help target
+help:
+	@echo "Available targets:"
+	@echo "  build    - Compile the project"
+	@echo "  test     - Run tests"
+	@echo "  clean    - Remove object files and executable"
+	@echo "  all      - Build the project (default)"
+	@echo "  help     - Show this help message"
+
+.PHONY: all build test clean help
