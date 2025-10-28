@@ -1,5 +1,4 @@
 ```
-# Output files
-*.txt
+__pycache__/
+*.pyc
 ```
-packages-microsoft-prod.deb
