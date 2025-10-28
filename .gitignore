@@ -1,57 +1,44 @@
-```
+```haskell
 # Compiled and build artifacts
-*.ex
-*.pyc
-*.class
 *.o
-*.obj
-*.out
-*.exe
-*.dll
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.p_o
 *.so
-*.a
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
+*.dll
+*.exe
 dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
+dist-newstyle/
+cabal/
+.stack-work/
+# Dependencies
+.venv/
+venv/
+node_modules/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-
 # Environment
 .env
 .env.local
 *.env.*
-
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
-
-# Compressed files
+*.prof
+*.vcd
+# Distribution files
+*.tar
+*.tar.gz
 *.zip
 *.gz
-*.tar
-*.tgz
 *.bz2
 *.xz
 *.7z
@@ -66,7 +53,6 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
 *.tar.bz2
 *.tar.xz
 *.tar.zst
