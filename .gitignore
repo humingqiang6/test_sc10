@@ -1,9 +1,46 @@
 ```
-# Temp files
+# Compiled and build artifacts
+*.fsxproj
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.obj
+*.lib
+*.so
+*.dylib
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+lib/
+ref/
+
+# Logs and temp files
+*.log
 *.tmp
 *.temp
-*.toml.tmp
+*.cache
 
-# Original temp file from changes
-tmp.bvsCs0eotx.toml
+# Editor/IDE
+.vscode/
+.idea/
+*.userprefs
+*.useros
+*.user
+.DS_Store
+Thumbs.db
+
+# Build output
+bin/
+obj/
+out/
+target/
+build/
+
+# Configuration
+*.userprefs
+*.useros
+*.user
 ```
