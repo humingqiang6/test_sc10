@@ -1,5 +1,1 @@
-(book.xml is a source/config file, so no ignores needed)
-
-```text
-
-```
+Nothing to output - the added files are both Ruby source files (.rb) which should not be ignored.
