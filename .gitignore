@@ -1,18 +1,13 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+(random_filename.txt appears to be a temporary or generated file that should be ignored)
 
-# Environment and config files
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-```
+*.txt
+!README.txt
+!readme.txt
+!LICENSE.txt
+!license.txt
+!CHANGELOG.txt
+!changelog.txt
+!TODO.txt
+!todo.txt
+!NOTES.txt
+!notes.txt
