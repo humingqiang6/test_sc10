@@ -1,4 +1,33 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Elixir/Mix specific ignores
+ebin/
+deps/
+_build/
+*.ez
+*.beam
+*.plt
+.erlang.cookie
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
