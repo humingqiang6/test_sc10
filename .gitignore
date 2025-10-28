@@ -1,5 +1,4 @@
 ```
-# Zig build artifacts and dependencies
-zig-*/
+# Generated from file changes
+*.thrift
 ```
-zig.tar.xz
