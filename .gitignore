@@ -1,1 +1,39 @@
-Nothing should be ignored based on the provided file changes. The added file `postgres_connect_abc123.py` is a source code file that should be tracked in version control.
+```gitignore
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webm
+
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+```
