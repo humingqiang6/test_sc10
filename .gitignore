@@ -1,3 +1,27 @@
-(recipe.rb is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.app
+*.beam
+*.o
+*.obj
+ebin/
 
-(empty — output nothing)
+# Dependencies
+rebar3/
+_erl_types/
+*.plt
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
