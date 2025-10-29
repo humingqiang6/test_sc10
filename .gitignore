@@ -1,11 +1,17 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
 *.out
 
 # Dependencies
-vendor/
+.venv/
+venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -21,12 +27,7 @@ vendor/
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
+# System files
 .DS_Store
 Thumbs.db
 ```
