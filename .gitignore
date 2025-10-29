@@ -1,4 +1,4 @@
 ```
-# Configuration files
-*.hcl
+__pycache__/
+*.pyc
 ```
