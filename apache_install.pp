@@ -1,0 +1,44 @@
+# Puppet manifest to install Apache web server
+class apache_install {
+  # Install Apache package
+  package { 'apache2':
+    ensure => installed,
+    name   => $facts['os']['family'] ? {
+      'RedHat' => 'httpd',
+      'Debian' => 'apache2',
+      'Suse'   => 'apache2',
+      default  => 'apache2',
+    },
+  }
+
+  # Ensure Apache service is running and enabled
+  service { 'apache2':
+    ensure  => running,
+    name    => $facts['os']['family'] ? {
+      'RedHat' => 'httpd',
+      'Debian' => 'apache2',
+      'Suse'   => 'apache2',
+      default  => 'apache2',
+    },
+    enable  => true,
+    require => Package['apache2'],
+  }
+
+  # Create a basic index.html file
+  file { '/var/www/html/index.html':
+    ensure  => file,
+    content => "<html>
+<head>
+  <title>Welcome to Apache!</title>
+</head>
+<body>
+  <h1>Apache is running successfully!</h1>
+  <p>This page confirms that Apache has been installed and configured properly.</p>
+</body>
+</html>",
+    require => [Package['apache2'], Service['apache2']],
+  }
+}
+
+# Include the class
+include apache_install
