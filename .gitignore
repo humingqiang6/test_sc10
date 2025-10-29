@@ -1,14 +1,7 @@
 ```
-# Generated from file changes
-# Proto files and their compiled artifacts
-*.proto
-*.pb.go
-*.py
-*.java
-*.js
-*.ts
-
-# Common compiled/build artifacts
+# Compiled and build artifacts
+*.class
+*.pyc
 *.o
 *.obj
 *.exe
@@ -17,38 +10,34 @@
 *.a
 *.out
 
-# Build directories
-build/
-dist/
-target/
-out/
-
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
-.pipenv/
-poetry.lock
-go.mod
-go.sum
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
-# Environment files
-.env
-.env.local
-.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+*.env.*
 
-# OS files
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
 
@@ -57,11 +46,27 @@ coverage/
 htmlcov/
 .coverage
 
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
+# Common compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
