@@ -1,24 +1,37 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Logs and temp files
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
 
-# Editors
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
+*.out
+*.bin
+*.hex
+
+# IDE and editor files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Coverage and test results
+coverage/
+htmlcov/
+*.coverage
+.pytest_cache/
+.mypy_cache/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
