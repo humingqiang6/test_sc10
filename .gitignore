@@ -1,4 +1,5 @@
 ```
-*.txt
-swap_template/
+# Puppet files
+*.pp.bak
+*.pp~
 ```
