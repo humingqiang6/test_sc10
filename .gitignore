@@ -1,1 +1,12 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a single source file (SjleUrvRfZ.f90) without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Executables
+max_finder
+# Logs and temp files
+*.txt
+*.tmp
+*.log
+```
