@@ -1,28 +1,28 @@
 ```
 # Compiled and build artifacts
-*.rs.bk
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
+*.hi
+*.chi
+*.chs
+*.hcr
+dist/
+build/
 # Dependencies
-target/
-
+.cabal-sandbox/
+cabal-dev/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
 # Editors
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Haskell-specific
+.hie
+*.dyn_o
+*.dyn_hi
+*.prof
+*.v1hi
+*.tix
 ```
