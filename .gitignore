@@ -1,23 +1,36 @@
 ```
+# Prolog related
+*.pl~
+*.plt
+*.qlf
+
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
 *.out
 
 # Dependencies
-.venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
 venv/
+.venv/
 pip-log.txt
-pipenv/
-*.egg-info/
-
-# Logs and temp files
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
 *.tmp
 *.swp
-*.swo
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
@@ -30,20 +43,18 @@ pipenv/
 *.swp
 *.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
-
 # Distribution / packaging
-dist/
-build/
-*.egg
-*.eggs
-*.whl
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 ```
