@@ -1,1 +1,40 @@
-Nothing should be ignored since the added files are only Python source files (.py) which are source code and should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+*.so
+*.dll
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Julia-specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+.julia/
+
+# Build directories
+build/
+dist/
+target/
+```
