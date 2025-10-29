@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for this change list. The file 'family_facts.pl' is a source code file (Prolog file) and should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
+```
+# JSON files that appear to be temporary/config
+*.json
+y8l51y7mtmv5.json
+```
