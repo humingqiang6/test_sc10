@@ -1,4 +1,39 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+*.framework/
+*.dylib/
+*.bundle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+DerivedData/
+*.app/
+*.dSYM/
 ```
