@@ -1,4 +1,85 @@
 ```
 # Compiled and build artifacts
-*.v
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Distribution / packaging
+.Python
+*.so
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*$py.class
+*$py.py
+*$py.pyc
+*$py.pyo
+*$py.pyd
+*$py.so
+*$py.o
+*$py.obj
+*$py.a
+*$py.lib
+*$py.dll
+*$py.exe
+*$py.out
+*$py.jar
+*$py.war
+*$py.ear
+*$py.swf
+*$py.zip
+*$py.tar
+*$py.gz
+*$py.bz2
+*$py.xz
+*$py.7z
+*$py.rar
+*$py.zst
+*$py.lz4
+*$py.lzh
+*$py.cab
+*$py.arj
+*$py.rpm
+*$py.deb
+*$py.Z
+*$py.lz
+*$py.lzo
+*$py.tar.gz
+*$py.tar.bz2
+*$py.tar.xz
+*$py.tar.zst
 ```
