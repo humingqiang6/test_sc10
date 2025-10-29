@@ -1,3 +1,38 @@
-(ansible_copy_task.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes - only a single YAML file was added)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-(empty - output nothing)
+# Dependencies
+vendor/bundle/
+.bundle/
+*.gem
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Ruby specific
+*.rbc
+cachec/*.cache
+**/.DS_Store
+```
