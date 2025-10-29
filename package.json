@@ -2,9 +2,9 @@
   "name": "hello-gcf",
   "version": "1.0.0",
   "description": "A simple Google Cloud Function",
-  "main": "index.js",
+  "main": "gcf-function.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node gcf-function.js"
   },
   "dependencies": {},
   "engines": {
