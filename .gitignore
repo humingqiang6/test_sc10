@@ -5,10 +5,7 @@
 *.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+vendor/
 
 # Logs and temp files
 *.log
@@ -23,9 +20,4 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
-
-# Distribution and build directories
-dist/
-build/
-target/
 ```
