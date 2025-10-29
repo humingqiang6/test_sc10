@@ -1,1 +1,38 @@
-Nothing to output - the added file 'iiLyZh7Ox3zr.lua' is a source code file and should not be ignored.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build/dist directories
+dist/
+build/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
