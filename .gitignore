@@ -1,4 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+Nothing needs to be added to .gitignore for this change list. The Jenkinsfile is a source configuration file that should be tracked in version control.
