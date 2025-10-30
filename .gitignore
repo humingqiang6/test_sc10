@@ -1,12 +1,47 @@
 ```
-# Generated/Output files
-*.csv
+# Compiled Haskell files
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
 
-# PowerShell and shell artifacts
-*.ps1~
-*.sh~
+# Cabal build artifacts
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal.sandbox.config
 
-# Temporary files
-*.tmp
-*.temp
+# Stack build artifacts
+.stack-work/
+
+# GHCi files
+*.ghci
+
+# HIE files (Haskell IDE Engine)
+.hie/
+
+# HLS (Haskell Language Server) cache
+.hls/
+
+# Vim swap files
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE directories
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
