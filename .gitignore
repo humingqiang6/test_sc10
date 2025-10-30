@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.hcl
-```
+Nothing should be ignored based on the provided file changes. The added files (`iterate_list.groovy` and `txD4BzBJ1V.groovy`) are source code files that should be tracked in version control.
