@@ -1,27 +1,27 @@
 ```
-# Compiled and build artifacts
-*.app
-*.beam
-*.o
-*.obj
-ebin/
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 
 # Dependencies
-rebar3/
-_erl_types/
-*.plt
+.zigmod/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
