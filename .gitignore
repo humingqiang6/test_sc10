@@ -1,1 +1,55 @@
-Nothing to output - the added file 'math_module.ml' is a source code file (.ml extension indicates OCaml/Standard ML source code) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the change list that would require adding ignore rules.
+```
+# Compiled and build artifacts
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+*.class
+*.o
+*.obj
+*.out
+
+# F# specific
+**/bin/
+**/obj/
+
+# Dependencies
+packages/
+**/node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.zip
+
+# F# project specific build outputs
+**/Debug/
+**/Release/
+```
