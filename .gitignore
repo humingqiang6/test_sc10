@@ -1,5 +1,4 @@
 ```
-# Serverless framework
-.serverless/
-serverless_*.yml
+*.f90
+*.tmp
 ```
