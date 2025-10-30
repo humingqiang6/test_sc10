@@ -11,10 +11,12 @@ SRCDIR = src
 OBJDIR = obj
 BINDIR = bin
 
+# Executable name variable
+EXECUTABLE_NAME = my_program
 # Source files (adjust these based on your project)
 SOURCES = $(wildcard $(SRCDIR)/*.cpp)
 OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
-TARGET = $(BINDIR)/main
+TARGET = $(BINDIR)/$(EXECUTABLE_NAME)
 
 # Test files
 TEST_SOURCES = $(wildcard $(SRCDIR)/*_test.cpp)
@@ -77,4 +79,11 @@ help:
 	@echo "  test    - Run tests"
 	@echo "  clean   - Remove build artifacts"
 	@echo "  rebuild - Clean and rebuild"
+	@echo "  save-random-file - Save executable name to a random-named file"
 	@echo "  help    - Show this help message"
+
+# Save executable name to a random-named file
+save-random-file:
+	@mkdir -p random_files
+	@echo "$(EXECUTABLE_NAME)" > random_files/exec_name_$$(date +%s%N).txt
+	@echo "Executable name saved to a random-named file in random_files/"
