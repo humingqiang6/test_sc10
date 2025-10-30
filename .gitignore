@@ -1,4 +1,13 @@
 ```
-# GitHub workflow artifacts (if any build artifacts are generated)
-.github/workflows/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Swap result files
+swap_result_*.txt
 ```
