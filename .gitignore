@@ -1,9 +1,5 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+(network_data_fetcher.dart is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# Configuration files (if they contain sensitive data)
-db_config.ini
+```dart
+
 ```
