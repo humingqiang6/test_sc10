@@ -1,5 +1,1 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
-```
+Nothing should be ignored based on the provided file changes. The added file `flask_app_gkqxz0xh.py` is a source code file that should be tracked in version control.
