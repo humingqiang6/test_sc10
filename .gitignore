@@ -1,1 +1,1 @@
-Nothing to ignore - the added file `fortran_loop.f90` is a source code file and should not be ignored.
+Nothing needs to be added to .gitignore for this change list, as it only contains a Python source file (`lambda_lt5x7p96zx.py`) which should not be ignored.
