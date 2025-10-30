@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes, as they only include Ruby source files (.rb) which are legitimate project files.
+```
+# Generated from file changes
+*.thrift
+```
