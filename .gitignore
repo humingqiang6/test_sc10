@@ -1,16 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Executables
-max_finder
-
-# Logs and temp files
-*.log
+# PowerShell/Windows specific
 *.tmp
-*.swp
+*.log
+Thumbs.db
 
 # Environment
 .env
@@ -20,21 +12,9 @@ max_finder
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-dist/
-build/
+# System files
+.DS_Store
 ```
