@@ -1,85 +1,63 @@
 ```
-# Dependencies
-node_modules/
+# Julia compiled files
+*.ji
 
-# Environment
-.env
-.env.local
-.env.*
+# Julia installation directory
+julia-*/
+
+# BSON files
+*.bson
 
 # Logs
 *.log
 
-# Editor/IDE
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python artifacts (if any Python components)
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
 
 # Build artifacts
-dist/
 build/
-*.o
-*.obj
+dist/
+target/
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.out
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/modules/
-*.sublime-workspace
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-*.min.js
-*.min.css
-
-# Compiled source
-*.com
-*.class
-*.dll
-*.exe
-*.o
-*.so
-*.out
-
-# Packages
-*.7z
-*.rar
+# Compressed files
+*.zip
 *.gz
 *.tar
-*.zip
+*.tgz
 *.bz2
 *.xz
+*.7z
+*.rar
 *.zst
 *.lz4
 *.lzh
@@ -90,46 +68,4 @@ build/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-.Trashes
-*.nib
-*._*
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# Coverage directory used by tools like istanbul
-coverage/
-*.lcov
-
-# Temporary folders
-tmp/
-temp/
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# Various
-*.swp
-*.swo
-*~
 ```
