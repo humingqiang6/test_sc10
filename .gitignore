@@ -1,23 +1,52 @@
 ```
 # Compiled and build artifacts
+*.mex*
 *.o
 *.obj
+*.a
+*.so
+*.dll
+*.exe
 *.out
 
 # Dependencies
-lib/
-deps/
-.sass-cache/
+octave-workspace/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Crystal-specific
-.crystal/
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Distribution
+dist/
+build/
+*.tar.gz
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
 ```
