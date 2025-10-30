@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Swift source file (PointStructure.swift) which should not be ignored.
+Nothing should be ignored in this case, as the added file is a source code file (HTML) and there are no build artifacts, dependencies, or temporary files in the changes.
