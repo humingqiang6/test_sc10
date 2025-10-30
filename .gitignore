@@ -1,4 +1,4 @@
 ```
-# System files
-*.ps1
+# Kubernetes config files
+k8s-service-config-*.yaml
 ```
