@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'CDOkkXlpdsCt.groovy' is a source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
+```
+# Temporary vector data files
+vector_data_*.txt
+```
