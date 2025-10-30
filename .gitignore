@@ -1,13 +1,18 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.out
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.ds_store
+Thumbs.db
 
 # Logs and temp files
-*.log
 *.tmp
+*.log
 *.swp
+*.swo
 
 # Environment
 .env
@@ -17,6 +22,8 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store

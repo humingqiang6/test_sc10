@@ -1,0 +1,14 @@
+Sub FillCells()
+    Dim i As Integer
+    Dim j As Integer
+    
+    ' 使用嵌套循环填充单元格
+    For i = 1 To 10 ' 行循环
+        For j = 1 To 5 ' 列循环
+            ' 在对应的单元格中填入值 (行号, 列号)
+            Cells(i, j).Value = "R" & i & "C" & j
+        Next j
+    Next i
+    
+    MsgBox "单元格填充完成！"
+End Sub
