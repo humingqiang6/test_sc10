@@ -1,34 +1,54 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
 *.o
 *.obj
-*.exe
-*.dll
+*.a
 *.so
+*.dll
+*.pyc
 *.class
-*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
+.opam/
+.dune/
+_build/
+/_build/
+/_opam/
+/node_modules/
+/venv/
+/.venv/
+/__pycache__/
+.mypy_cache/
+.pytest_cache/
+/dist/
+/build/
+/target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Build directories
-dist/
-build/
-target/
-*.log
-*.tmp
-*.swp
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
@@ -39,7 +59,7 @@ coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Archives
 *.zip
 *.gz
 *.tar
@@ -62,21 +82,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# MyPy
-.mypy_cache/
-# PyTest
-.pytest_cache/
-
-# Gradle
-.gradle/
-
-# F# specific
-*.fsproj.user
-*.userprefs
-*.suo
-*.user
-bin/
-obj/
-out/
 ```
