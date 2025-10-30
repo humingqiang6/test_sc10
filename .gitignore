@@ -1,5 +1,1 @@
-```
-# Thrift generated files
-*.thrift.gen-*
-gen-*/
-```
+Nothing needs to be added to .gitignore for this change list. The added file 'iHb5fZLpvo.f90' is a source code file (.f90 extension indicates Fortran source code) and should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
