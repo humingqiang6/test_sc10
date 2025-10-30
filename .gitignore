@@ -1,4 +1,1 @@
-```
-node_modules/
-package-lock.json
-```
+Nothing to output - the added file 'multiplication_table.nim' is a source code file and should not be ignored.
