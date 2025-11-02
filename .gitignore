@@ -1,4 +1,26 @@
 ```
-__pycache__/
-*.pyc
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.Rprofile
+.Renviron
+packrat/
+renv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rproj.user/
+.Rhistory
+.Rapp.history
 ```
