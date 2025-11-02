@@ -1,6 +1,1 @@
-```
-# Temporary shell scripts
-*.sh.swp
-*.sh~
-script_*.sh
-```
+Nothing to output - the added file 's9GErB1o7T.f90' is a source code file (.f90 extension indicates Fortran 90 source code) and does not match any of the patterns that should be ignored according to the rules. Since there are no build artifacts, dependency directories, or other ignorable files in the changes, no .gitignore content is needed.
