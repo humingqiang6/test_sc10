@@ -1,0 +1,62 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17
+
+# Directories
+SRCDIR = src
+OBJDIR = obj
+BINDIR = bin
+
+# Source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
+TARGET = $(BINDIR)/main
+
+# Test files
+TEST_SOURCES = $(wildcard $(SRCDIR)/*_test.cpp)
+TEST_TARGET = $(BINDIR)/test
+
+.PHONY: all build test clean
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Link executable
+$(TARGET): $(OBJECTS) | $(BINDIR)
+	$(CXX) $(OBJECTS) -o $@ $(LDFLAGS)
+	@echo "Build completed: $@"
+
+# Compile source files
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp | $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Create directories
+$(OBJDIR) $(BINDIR):
+	mkdir -p $@
+
+# Test target
+test: $(TEST_TARGET)
+	@echo "Running tests..."
+	./$(TEST_TARGET)
+
+# Build test executable
+$(TEST_TARGET): $(OBJECTS) $(TEST_SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%_test.o) | $(BINDIR)
+	$(CXX) $(CXXFLAGS) $(OBJECTS) $(TEST_SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%_test.o) -o $@ $(LDFLAGS)
+	@echo "Test build completed: $@"
+
+# Clean build artifacts
+clean:
+	rm -rf $(OBJDIR) $(BINDIR)
+	@echo "Clean completed"
+
+# Install target (if needed)
+install: build
+	# Add installation commands here if needed
+	@echo "Installation completed"
