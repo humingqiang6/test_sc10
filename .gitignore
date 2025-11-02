@@ -1,8 +1,1 @@
-```
-# Temporary files
-*.tmp
-temp_*.txt
-
-# Docker related
-*.Dockerfile
-```
+Nothing should be ignored based on the provided file changes. The added file `mysql_connect_783942.php` is a source code file that should be tracked in version control.
