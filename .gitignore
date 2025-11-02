@@ -1,12 +1,1 @@
-```
-# Generated/Output files
-*.csv
-
-# PowerShell and shell artifacts
-*.ps1~
-*.sh~
-
-# Temporary files
-*.tmp
-*.temp
-```
+Nothing should be ignored based on the provided file changes. The added file `main.go` is a source code file that should be tracked in version control.
