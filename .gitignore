@@ -1,32 +1,75 @@
 ```
-# Terraform and infrastructure
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.retry
-*.tmp
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Environment and configuration
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs and temporary files
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
 *.tmp
 *.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Dart/Flutter specific
+.dart_tool/
+.packages
+*.dart.js
+*.part.js
+*.js
+*.js.map
+*.dart.js.map
+*.part.js.map
+*.dill
+*.cache
+build/
+*.g.dart
+*.freezed.dart
 
-# Editor/IDE files
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# System
+.DS_Store
+Thumbs.db
 ```
