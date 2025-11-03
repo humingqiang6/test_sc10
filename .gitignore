@@ -1,4 +1,5 @@
-```
-# Docker
-docker-compose-*.yml
+```bash
+# Backup scripts
+*_backup.sh
+backup_script.sh
 ```
