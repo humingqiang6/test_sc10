@@ -1,15 +1,18 @@
 ```
-# Temporary files
+# Compiled files
+*.class
+
+# Temp files
 *.tmp
 *.temp
-
-# Logs
-*.log
 
 # Environment files
 .env
 .env.local
 *.env.*
+
+# Logs
+*.log
 
 # Editor/IDE files
 .vscode/
@@ -20,6 +23,23 @@
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
 # Compressed files
 *.zip
