@@ -1,5 +1,259 @@
 ```
-# Thrift generated files
-*.thrift.gen-*
-gen-*/
+# Zig build artifacts and dependencies
+zig-*/
+**/zig-*/
+!zig_versions.json
+
+# Compressed archives
+*.tar.xz
+*.xz
+
+# Build directories (if any)
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Rust/Cargo (if applicable)
+Cargo.lock
+Cargo.toml.orig
+Cargo.toml~
+
+# Go (if applicable)
+go.sum
+go.mod
+*.syso
+
+# Java (if applicable)
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.hprof
+.DS_Store
+!DS_Store
+
+# C/C++ (if applicable)
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.obj
+
+# Python (if applicable)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js (if applicable)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# Ruby (if applicable)
+*.gem
+*.rbc
+.bundle/
+.config/yardoc
+.yardoc
+Gemfile.lock
+Gemfile~
+# C-extensions
+*.so
+
+# .NET (if applicable)
+*.sln
+*.csproj
+*.vbproj
+*.njsproj
+*.nproj
+*.fsproj
+*.user
+*.userosscache
+*.suo
+*.pdb
+*.userprefs
+*.cache
+*.VC.db
+*.VC.VC.opendb
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.VC.opendb
+*.VC.db
+*.ipch
+*.obj
+*.iobj
+*.ilk
+*.resources
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.bak
+*.cache
+*.ilk
+*.suo
+*.sln.docstates
+*.userprefs
+*.cache
+*.VC.VC.opendb
+*.VC.db
+*.ipch
+*.obj
+*.iobj
+*.ilk
+*.resources
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.bak
+*.cache
+*.ilk
+*.suo
+*.sln.docstates
+*.userprefs
+*.cache
+*.VC.VC.opendb
+*.VC.db
+*.ipch
+*.obj
+*.iobj
+*.ilk
+*.resources
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# Compression
+*.zip
+*.tar
+*.gz
+*.bz2
+*.rar
+*.7z
+*.xz
+*.lz
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Images (not ignored as per rules)
+# *.png
+# *.jpg
+# *.jpeg
+# *.bmp
+# *.gif
+# *.webm
+
 ```
