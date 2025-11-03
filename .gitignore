@@ -1,41 +1,47 @@
-```
-# Environment files
-*.env
-*.env.*
-.env.local
-
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-.env.*
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
+```kotlin
+# Compiled Kotlin files
+*.class
+*.jar
+*.war
+*.aar
 
 # Build directories
-dist/
 build/
+dist/
+out/
+
+# Dependencies
+.gradle/
+node_modules/
+venv/
+.venv/
+__pycache__/
 *.egg-info/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
@@ -56,8 +62,4 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
