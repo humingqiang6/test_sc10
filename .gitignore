@@ -1,5 +1,12 @@
-(book.xml is a source/config file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.pl~
 
-```text
+# Logs and temp files
+*.tmp
+*.log
 
+# Editors
+.vscode/
+.idea/
 ```
