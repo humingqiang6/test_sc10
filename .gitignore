@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'qw6k8LtsRmff.cs' is a source code file (.cs extension) which should not be ignored.
+```
+# JSON files
+*.json
+```
