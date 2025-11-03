@@ -1,1 +1,4 @@
-Nothing to output - the added files are both Ruby source files (.rb) which should not be ignored.
+```
+# Compiled and build artifacts
+*.r
+```
