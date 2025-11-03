@@ -1,22 +1,33 @@
 ```
-# PowerShell session files
-*.ps1
-
-# Logs and temp files
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
+*.out
+*.obj
+*.o
 
-# Environment
-.env
-.env.local
-.env.*
+# Simulation and synthesis outputs
+sim/
+sim_build/
+build/
+target/
+*.pb
+*.bin
+*.hex
+*.bit
+*.mif
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.~
 ```
