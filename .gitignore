@@ -1,4 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-```
+Nothing should be ignored based on the provided file changes. The added file 'x44ln8t8zo.md' is a markdown source file that should be tracked in version control.
