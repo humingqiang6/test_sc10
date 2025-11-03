@@ -1,46 +1,26 @@
 ```
-# Compiled and build artifacts
-*.fsxproj
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.obj
-*.lib
-*.so
-*.dylib
-
-# Dependencies
-.paket/
-packages/
-node_modules/
-lib/
-ref/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.temp
-*.cache
 
-# Editor/IDE
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
-*.userprefs
-*.useros
-*.user
+*.swp
+*.swo
+
+# System files
 .DS_Store
 Thumbs.db
 
-# Build output
-bin/
-obj/
-out/
-target/
-build/
-
-# Configuration
-*.userprefs
-*.useros
-*.user
+# Running service files
+running_services_*.txt
 ```
