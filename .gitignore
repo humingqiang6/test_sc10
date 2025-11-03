@@ -1,5 +1,5 @@
-```
-# Thrift generated files
-*.thrift.gen/
-gen-*/
+(script_dl3fgphb.py is a regular Python source file, not a build artifact or dependency, so no .gitignore rules needed)
+
+```python
+
 ```
