@@ -1,35 +1,15 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.vvp
-*.bin
-*.out
-*.obj
-*.o
+# SQL query files (if they are generated/temporary)
+*.sql
 
-# Dependencies
-lib/
-deps/
-
-# Logs and temp files
+# If this is a database project with build artifacts
+dist/
+build/
 *.log
 *.tmp
 *.swp
-
-# Editors
+.env
+.env.local
 .vscode/
 .idea/
-
-# Simulation and synthesis tools
-sim/
-syn/
-work/
-*.db
-*.pb
-
-# Backup files
-*~
-*.bak
-*.backup
 ```
