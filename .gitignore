@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added files are a Python script and a TOML configuration file, which are source/config files that should be tracked in version control.
+(binary_classifier_model.py, oangouqast.py, simple_binary_classifier.py are all source code files, and no build artifacts, dependencies, or temp files in the changes)
+
+(empty — output nothing)
