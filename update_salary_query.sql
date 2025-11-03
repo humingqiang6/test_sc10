@@ -1,0 +1,1 @@
+UPDATE employees SET salary = ? WHERE employee_id = ?;
