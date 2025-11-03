@@ -1,5 +1,15 @@
-```bash
-# Backup scripts
-*_backup.sh
-backup_script.sh
+```
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Package lock
+package-lock.json
 ```
