@@ -1,14 +1,13 @@
 ```
-# Elixir/Mix specific ignores
-ebin/
-deps/
-_build/
-*.ez
-*.beam
-*.plt
-.erlang.cookie
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
 # Dependencies
+.venv/
+venv/
 node_modules/
 
 # Logs and temp files
@@ -19,15 +18,14 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Distribution and build directories
+dist/
+build/
+target/
 ```
