@@ -1,5 +1,4 @@
-(book.xml is a source/config file, so no ignores needed)
-
-```text
-
+```
+# GraphQL files - typically these are source files, not build artifacts
+# No need to ignore GraphQL files as they appear to be source code
 ```
