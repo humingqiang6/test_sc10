@@ -1,5 +1,5 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# GraphQL schema files are source code - don't ignore them
+# The added .graphql files appear to be source/schema files
+# No build artifacts, dependencies, or temp files detected in changes
 ```
