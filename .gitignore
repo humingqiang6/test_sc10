@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.f90) which should not be ignored.
+Nothing needs to be ignored since only a Swift source file was added and no build artifacts, dependencies, or temporary files are present in the changes.
