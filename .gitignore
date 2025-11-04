@@ -1,19 +1,43 @@
 ```
 # Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
 *.o
 *.obj
 *.out
+*.exe
+*.dll
+*.so
+*.a
+
 # Dependencies
-go.sum
+.dune/
+.opam/
+esy.lock/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-# Environment
-.env
-.env.local
-.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
+*.omc
+*.otf
+*.pfb
+*.pfm
+*.ttf
+*.woff
+*.woff2
 ```
