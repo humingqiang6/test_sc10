@@ -1,48 +1,5 @@
-```
-# Compiled and build artifacts
-*.fsx
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.cache
-*.build
-*.tmp
+(variable.tf is a source configuration file, no build artifacts, dependencies, or temp files detected in changes - output empty)
 
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.userprefs
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
-
-# OS generated files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-```
-
-Wait, let me reconsider this. The only file added is `square_function_7294.fs` which appears to be a source code file (F#). There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding ignore rules.
-
-```
+```go
 
 ```
