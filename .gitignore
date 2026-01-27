@@ -1,5 +1,1 @@
-(go_slice_example.go is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
-
-```go
-
-```
+Nothing to output - the change list contains only a single Lua source file (.lua) which should not be ignored.
