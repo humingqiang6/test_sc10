@@ -1,4 +1,11 @@
 ```
-# Docker-related
-Dockerfile.flask_app
+# Crystal build artifacts
+*.cr
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
