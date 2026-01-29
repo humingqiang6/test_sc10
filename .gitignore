@@ -1,28 +1,3 @@
-```
-# Generated from file changes
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.java
-*.thrift.rb
-*.thrift.php
-*.thrift.go
-*.thrift.perl
-*.thrift.cpp
-*.thrift.st
-*.thrift.csharp
-*.thrift.d
-*.thrift.dart
-*.thrift.js
-*.thrift.lua
-*.thrift.ocaml
-*.thrift.php
-*.thrift.pike
-*.thrift.pl
-*.thrift.rb
-*.thrift.scala
-*.thrift.smalltalk
+```go
+
 ```
