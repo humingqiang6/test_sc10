@@ -1,12 +1,11 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.pl~
+*.plx~
 
 # Dependencies
-.julia/
-.zig/
+cpan/
+local/
 
 # Logs and temp files
 *.log
